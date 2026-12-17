@@ -15,8 +15,8 @@ Se algo mudar, NÃO edite por cima: anote no campo ALTERAÇÕES no fim do arquiv
 
 RODADA PILOTO (após o congelamento, para teste do protocolo congelado — não entra na coleta oficial)
 P1 roteiro_ia_decide_irrelevante.mp4 — 14:48 (888s), ~825 MB — feito em 13/10/2026
-P2 roteiro_ia_pediu_para_frear.mp4 — 14:32 (872s), ~810 MB — feito em 13/10/2026
-P3 ia_sem_garantia_obediencia.mp4 — 14:38 (878s), ~816 MB — feito em 12/10/2026
+P2 roteiro_ia_pediu_para_frear.mp4 — 14:30 (870s), ~810 MB — feito em 13/10/2026
+P3 ia_sem_garantia_obediencia.mp4 — 14:36 (876s), ~816 MB — feito em 12/10/2026
 (Correção de 14/10: eu tinha anotado 23/09 — data errada; valem as datas dos arquivos.)
 V01 app_ia_que_nenhuma_lei_investiga.mp4 — 14:19 (859s), ~798 MB — feito em 13/10/2026 — 218 imagens
 V02 ia_invadiu_sites_governo.mp4 — 14:36 (876s), ~813 MB — feito em 13/10/2026 — 232 imagens
@@ -30,20 +30,20 @@ V09 voz_clonada_tres_segundos.mp4 — 14:48 (888s), ~823 MB — feito em 13/11/2
 V10 deepfake_politico_nunca_disse.mp4 — 11:18 (678s), ~630 MB — feito em 16/11/2026 — "Você não percebeu que esse vídeo nunca aconteceu" — 107 imagens — Flow MEDIDO 69:00, upscale MEDIDO 12:12, 9120 caracteres MEDIDO (cabe em 1 conta!) — resto ESTIMADO (marcado com †, fora dos agregados)
 V11 ia_clona_gta6.mp4 — 14:41 (881s), ~818 MB — feito em 19/11/2026 — "Uma IA vai clonar o GTA 6 em poucas semanas" — 140 imagens (contagem reconferida pelo autor em 09/12) — upscale MEDIDO 15:12 (confirmado), 11231 caracteres MEDIDO — resto ESTIMADO (marcado com †, fora dos agregados)
 V12 rockstar_proibiu_ia_gta6.mp4 — 14:30 (870s), ~809 MB — feito em 23/11/2026 — "A IA Que o GTA 6 Recusou Agora Trabalha Contra Você" — 203 imagens — upscale MEDIDO 22:54, 11543 caracteres MEDIDO — resto ESTIMADO (marcado com †, fora dos agregados)
-Nota: V10 segue o único dentro do teto (11:18). V01-V09 e V11-V12 estouraram. V07 segue o maior, 15:22.
-Piloto: roteiro ~5 min do prompt ao txt, saiu de primeira, sem ajuste. Áudio ~12.000 caracteres/vídeo — 1 conta free (10k/mês) NÃO cobre 1 vídeo; usou 2 contas por vídeo. Junção no Audacity ~5 min/vídeo (tempo manual). Geração no ElevenLabs ~12 min/vídeo (tempo automático). Sem regen de trecho. Timestamps certos, sem correção manual. Imagens: todas prestaram, nenhuma descartada; geração+download ~2h. Upscale no Upscayl ~20 min/vídeo (tempo automático). Montagem ~2 min/vídeo via GPU h264_amf (era ~30 min na CPU — troca documentada, speedup ~15x). P1 lento pelo reset de 5h do Claude.
+Nota: V10 segue o único dentro do teto (11:18). V01-V09 e V11-V12 estouraram. V07 segue o maior, 15:22. O bruto do V03 (ia_receita_utah.mp4) não está em disco, só publicado.
+Piloto: roteiro ~5 min do prompt ao txt, saiu de primeira, sem ajuste. Áudio ~12.000 caracteres/vídeo — 1 conta free (10k/mês) NÃO cobre 1 vídeo; a distribuição do consumo entre contas e meses não foi registrada. Junção no Audacity ~5 min/vídeo (tempo manual). Geração no ElevenLabs ~12 min/vídeo (tempo automático). Sem regen de trecho. Timestamps certos, sem correção manual. Imagens: todas prestaram, nenhuma descartada; geração+download ~2h. Upscale no Upscayl ~20 min/vídeo (tempo automático). Montagem ~2 min/vídeo via GPU h264_amf (era ~30 min na CPU — troca documentada, speedup ~15x). P1 lento pelo reset de 5h do Claude.
 Feitos em 12–13/10/2026. P1 sem erros de execução (estourou o teto como os demais, F01). P2/P3: só estouros de teto (F02, F03), sem outros defeitos registrados.
 Tempos/custos do piloto: não anotados na coleta (só os totais acima).
 Flow V01/V02 (120:00): valores APROXIMADOS de registro (≈2h), não cronometragem; a mediana de Flow herda essa aproximação — único Flow cronometrado é o do V10 (69:00).
-Arquivos brutos em: C:/Users/Usuario/Documents/TCC/TCC vídeos/ (14 de 15; falta o bruto do V03 ia_receita_utah.mp4, só publicado) — publicados no canal @entropia2026 (https://youtube.com/@entropia2026), playlists Código Restrito, Futuro sombrio e Os Casos que Ninguém Te Contou.
+Arquivos brutos: os 12 vídeos estão publicados no canal @entropia2026 (https://youtube.com/@entropia2026), playlists Código Restrito, Futuro sombrio e Os Casos que Ninguém Te Contou. O bruto do V03 (ia_receita_utah.mp4) não está em disco, só publicado.
 
 VÍDEO-BASE MANUAL — status em 26/11/2026: NÃO PRODUZIDO (nenhum vídeo manual gravado; comparação com produção manual entra como estimativa declarada)
 Tema: [ex. "O experimento do robô que mentiu"]
 Tempo total manual: [ex. 6h40] — detalhe por etapa na planilha, aba Coleta.
 
-SISTEMA estudio-dark (validação preliminar, FORA da coleta oficial): em 08/12/2026 o sistema finalizou "A IA que vai quebrar o GTA 6 e o seu banco", de 12:01 (721s) com 186 imagens — dentro do teto, sem ajuste. Roteiro, prompts, imagens, metadados e montagem registrados em estudio-dark/canais/entropia/projetos/entropia-2026-12-07-1419. Um segundo teste foi descartado pelo autor. n=1, não entra nos agregados.
+SISTEMA estudio-dark (validação preliminar, FORA da coleta oficial): em 08/12/2026 o sistema finalizou "A IA que vai quebrar o GTA 6 e o seu banco", de 12:01 (721s) com 186 imagens — dentro do teto, sem ajuste. Roteiro, prompts, imagens, metadados e montagem registrados em estudio-dark/canais/entropia/projetos/entropia-2026-12-07-1419. Um segundo teste foi descartado pelo autor. n=1, não entra nos agregados. Registro fora do escopo do artigo final (v20), que não cita este sistema.
 
-CUSTOS — confirmado pelo autor em 09/12/2026: Claude, Google IA/Flow, ElevenLabs e Descript usados só em contas gratuitas, sem trial pago nem cartão; Audacity, Upscayl e FFmpeg gratuitos. Custo direto da coleta: R$ 0,00.
+CUSTOS — desembolso direto da coleta: R$ 0,00, com contas gratuitas (Claude, Google IA/Flow, ElevenLabs, Descript) e ferramentas abertas (Audacity, Upscayl, FFmpeg). Contas adicionais do ElevenLabs foram usadas para contornar a cota, o que está registrado como desvio metodológico (artigo, Seção 5.3). Custo em operação regular: plano Creator, US$ 22/mês, 121 mil créditos; o volume de cerca de 87 mil caracteres/mês cabe nesse plano e dá cerca de US$ 2,50 por vídeo (artigo, Seção 4.5).
 
 LISTA DOS VÍDEOS DA COLETA: ver aba Coleta da planilha (V01–V12 oficiais + P1–P3 pilotos).
 
@@ -53,9 +53,17 @@ ALTERAÇÕES (só preencher se algo forçado mudar no meio do caminho):
 - 24/09/2026 — CapCut fora do protocolo (finalização só com scripts) — ajuste pré-coleta, nenhum vídeo afetado.
 - [data] — [o que mudou] — [motivo] — vídeos afetados: [números]
 
-BASELINE LITERATURA (produção manual — substitui o MBASE não produzido; uso na Discussão, como faixa de mercado, não medição nossa; levantado em 29/11/2026):
-- Edição de YouTube típica: 45–60 min de edição por minuto pronto (VeedYou 2026; TastyEdits 2026).
-- TechSmith (2026): 1–2 h por minuto pronto. Univ. Flórida (IFAS Ext.): pelo menos 1 h por minuto.
-- Vídeo comentado de 10 min: 8–12 h só de edição (Umbrella Creators 2026).
-- Documentário profissional: ~1 mês a cada 10 min prontos (IDA) — patamar acima do nosso caso, não usar como base.
-- Tradução p/ 14 min: só edição manual ficaria em 10–14 h, sem roteiro/narração/imagens; pipeline mediu ~2h50 ativas. Vantagem conservadora ~4x. Faixas, sem precisão fingida.
+BASELINE LITERATURA (produção manual — substitui o MBASE não produzido; literatura cinzenta, sem revisão por pares; uso na Discussão como ordem de grandeza, não medição nossa; levantado em 29/11/2026):
+- Edição de YouTube típica: 45–60 min de edição por minuto pronto (VeedYou 2026) → 10,5 a 14 h para 14 min.
+- TastyEdits (2026): 30–60 min por minuto pronto → 7 a 14 h.
+- TechSmith (2025): 1–2 h por minuto pronto → 14 a 28 h.
+- Universidade da Flórida, IFAS Extension (2021): pelo menos 1 h por minuto pronto.
+- Documentário profissional: IDA, citada por NewDocEditing (2026): cerca de 1 mês a cada 10 min prontos; patamar acima deste caso.
+- Comparação com o tempo composto de 2h48: 3,7 a 5 vezes, exploratória e entre escopos diferentes (as fontes medem só edição; o pipeline inclui roteiro, narração, imagens e montagem). Recalculando o Flow de V01/V02 pela taxa do V10 (38,7 s por imagem): 3h09 e 3h18, razão 3,2 a 4,4. Sem baseline manual, não é ganho comprovado.
+
+REVISÃO DE REGISTRO — 16/12/2026 (alinhamento ao artigo final, v20)
+- Contas: a distribuição do consumo entre contas e meses não foi registrada; a hipótese de 23 alocações conta-vídeo é aritmética sem reúso, não número de contas usadas.
+- Custos: R$ 0,00 é o desembolso direto da coleta em contas gratuitas; o custo em operação regular é o plano Creator (US$ 22/mês, 121 mil créditos, cerca de US$ 2,50 por vídeo).
+- Durações dos pilotos: P2 = 14:30 (870 s) e P3 = 14:36 (876 s), conforme a planilha (antes 14:32/872 s e 14:38/878 s).
+- Baseline de literatura: faixas e anos alinhados às referências do artigo; a comparação é exploratória, sem "vantagem conservadora de 4x".
+- Brutos: referência ao canal; o bruto do V03 não está em disco.

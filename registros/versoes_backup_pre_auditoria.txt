@@ -1,0 +1,61 @@
+PIPELINE BASELINE — congelado em: 24/09/2026
+Regra: nada abaixo muda até o fim da coleta (10–15 vídeos).
+Se algo mudar, NÃO edite por cima: anote no campo ALTERAÇÕES no fim do arquivo.
+
+1. Roteiro ......... Claude, modelo: Sonnet 5.5 + prompt master: prompt_master_v1.txt (cópia em TCC_coleta/evidencias/)
+2. Narração ........ ElevenLabs, voz: Adam Borges - Sensual and Expressive + modelo: Eleven Multilingual v2 (velocidade 0.9, estabilidade 50%, similaridade 85%, estilo 3%, speaker boost ativado) + plano: gratuito, cota 10.000 caracteres/mês
+2b. Junção de áudio . Audacity 3.7.9 — junta os trechos do ElevenLabs num WAV único (tempo de junção conta como MANUAL do módulo áudio)
+3. Timestamps ..... Descript, versão: 152.0.3
+4. Prompts visuais . Claude, modelo: Sonnet 5.5, lotes de 20 por vez
+5. Imagens ......... Google Flow + extensão: FlowForge Pro - Veo AI Automator 6.3.1
+5b. Upscale ........ Upscayl 2.15.0 — só aceita PNG; montador também só lê PNG (por isso o passo converter_jfif_png)
+6. Montagem ........ scripts: montar_video_v1.py + renomear_imagens_v1.py + converter_jfif_png_v1.py (cópias em TCC_coleta/evidencias/) + FFmpeg: 2026-07-02-git-95a888b9ca-essentials_build-www.gyan.dev + preset h264_amf
+7. Finalização ..... Só scripts (CapCut fora do protocolo — decisão de 24/09; piloto também não usou)
+8. Metadados ....... Claude, modelo: Sonnet 5.5 (título + descrição + tags)
+
+RODADA PILOTO (após o congelamento, para teste do protocolo congelado — não entra na coleta oficial)
+P1 roteiro_ia_decide_irrelevante.mp4 — 14:48 (888s), ~825 MB — feito em 13/10/2026
+P2 roteiro_ia_pediu_para_frear.mp4 — 14:32 (872s), ~810 MB — feito em 13/10/2026
+P3 ia_sem_garantia_obediencia.mp4 — 14:38 (878s), ~816 MB — feito em 12/10/2026
+(Correção de 14/10: eu tinha anotado 23/09 — data errada; valem as datas dos arquivos.)
+V01 app_ia_que_nenhuma_lei_investiga.mp4 — 14:19 (859s), ~798 MB — feito em 13/10/2026 — 218 imagens
+V02 ia_invadiu_sites_governo.mp4 — 14:36 (876s), ~813 MB — feito em 13/10/2026 — 232 imagens
+V03 ia_receita_utah.mp4 — 14:17 (857s), ~797 MB — feito em 29/10/2026 — "A IA que já pode te receitar remédio — sem médico" — 214 imagens — tempos ESTIMADOS (marcados com † na planilha, fora dos agregados)
+V04 roteiro_ia_que_desligou_monitoramento.mp4 — 14:30 (870s), ~809 MB — feito em 30/10/2026 — "A IA que desligou o próprio vigia — e mentiu sobre isso" — 208 imagens — tempos ESTIMADOS (marcados com † na planilha, fora dos agregados)
+V05 ia_perigosa_trancada_google.mp4 — 14:48 (888s), ~826 MB — feito em 02/11/2026 — "A IA Mais Perigosa do Google Foi Trancada. E Isso Não Te Protege" — 197 imagens — tempos ESTIMADOS (marcados com † na planilha, fora dos agregados)
+V06 ia_demissoes_verdade.mp4 — 15:02 (902s), ~838 MB — feito em 02/11/2026 — "A IA é o motivo nº 1 de demissões. Mas ela tomou seu emprego?" — 212 imagens — tempos ESTIMADOS (marcados com † na planilha, fora dos agregados)
+V07 ia_desligada_por_decreto.mp4 — 15:22 (922s), ~857 MB — feito em 06/11/2026 — "A IA que foi desligada por decreto — e gente de verdade chorou" — 231 imagens — upscale MEDIDO 26 min (não média) — resto ESTIMADO (marcado com †, fora dos agregados)
+V08 bolha_ia_estoura.mp4 — 14:39 (879s), ~817 MB — feito em 10/11/2026 — "A IA Está Sendo Paga Com o Seu Dinheiro (E Você Não Sabe)" — 215 imagens — tempos ESTIMADOS (marcados com † na planilha, fora dos agregados)
+V09 voz_clonada_tres_segundos.mp4 — 14:48 (888s), ~823 MB — feito em 13/11/2026 — "Sua voz foi clonada em 3 segundos. Você ainda não sabe" — 214 imagens — tempos ESTIMADOS (marcados com † na planilha, fora dos agregados)
+V10 deepfake_politico_nunca_disse.mp4 — 11:18 (678s), ~630 MB — feito em 16/11/2026 — "Você não percebeu que esse vídeo nunca aconteceu" — 107 imagens — Flow MEDIDO 69:00, upscale MEDIDO 12:12, 9120 caracteres MEDIDO (cabe em 1 conta!) — resto ESTIMADO (marcado com †, fora dos agregados)
+V11 ia_clona_gta6.mp4 — 14:41 (881s), ~818 MB — feito em 19/11/2026 — "Uma IA vai clonar o GTA 6 em poucas semanas" — 140 imagens (contagem reconferida pelo autor em 09/12) — upscale MEDIDO 15:12 (confirmado), 11231 caracteres MEDIDO — resto ESTIMADO (marcado com †, fora dos agregados)
+V12 rockstar_proibiu_ia_gta6.mp4 — 14:30 (870s), ~809 MB — feito em 23/11/2026 — "A IA Que o GTA 6 Recusou Agora Trabalha Contra Você" — 203 imagens — upscale MEDIDO 22:54, 11543 caracteres MEDIDO — resto ESTIMADO (marcado com †, fora dos agregados)
+Nota: V10 segue o único dentro do teto (11:18). V01-V09 e V11-V12 estouraram. V07 segue o maior, 15:22.
+Piloto: roteiro ~5 min do prompt ao txt, saiu de primeira, sem ajuste. Áudio ~12.000 caracteres/vídeo — 1 conta free (10k/mês) NÃO cobre 1 vídeo; usou 2 contas por vídeo. Junção no Audacity ~5 min/vídeo (tempo manual). Geração no ElevenLabs ~12 min/vídeo (tempo automático). Sem regen de trecho. Timestamps certos, sem correção manual. Imagens: todas prestaram, nenhuma descartada; geração+download ~2h. Upscale no Upscayl ~20 min/vídeo (tempo automático). Montagem ~2 min/vídeo via GPU h264_amf (era ~30 min na CPU — troca documentada, speedup ~15x). P1 lento pelo reset de 5h do Claude.
+Feitos em 12–13/10/2026. P1 sem erros de execução (estourou o teto como os demais, F01). P2/P3: só estouros de teto (F02, F03), sem outros defeitos registrados.
+Tempos/custos do piloto: não anotados na coleta (só os totais acima).
+Flow V01/V02 (120:00): valores APROXIMADOS de registro (≈2h), não cronometragem; a mediana de Flow herda essa aproximação — único Flow cronometrado é o do V10 (69:00).
+Arquivos brutos em: C:/Users/Usuario/Documents/TCC/TCC vídeos/ (14 de 15; falta o bruto do V03 ia_receita_utah.mp4, só publicado) — publicados no canal @entropia2026 (https://youtube.com/@entropia2026), playlists Código Restrito, Futuro sombrio e Os Casos que Ninguém Te Contou.
+
+VÍDEO-BASE MANUAL — status em 26/11/2026: NÃO PRODUZIDO (nenhum vídeo manual gravado; comparação com produção manual entra como estimativa declarada)
+Tema: [ex. "O experimento do robô que mentiu"]
+Tempo total manual: [ex. 6h40] — detalhe por etapa na planilha, aba Coleta.
+
+SISTEMA estudio-dark (validação preliminar, FORA da coleta oficial): em 08/12/2026 o sistema finalizou "A IA que vai quebrar o GTA 6 e o seu banco", de 12:01 (721s) com 186 imagens — dentro do teto, sem ajuste. Roteiro, prompts, imagens, metadados e montagem registrados em estudio-dark/canais/entropia/projetos/entropia-2026-12-07-1419. Um segundo teste foi descartado pelo autor. n=1, não entra nos agregados.
+
+CUSTOS — confirmado pelo autor em 09/12/2026: Claude, Google IA/Flow, ElevenLabs e Descript usados só em contas gratuitas, sem trial pago nem cartão; Audacity, Upscayl e FFmpeg gratuitos. Custo direto da coleta: R$ 0,00.
+
+LISTA DOS VÍDEOS DA COLETA: ver aba Coleta da planilha (V01–V12 oficiais + P1–P3 pilotos).
+
+ALTERAÇÕES (só preencher se algo forçado mudar no meio do caminho):
+- 24/09/2026 — prompt_master: "7 a 11 min" → "10 a 14 min" no DNA (alinhar ao protocolo e aos canais) — ajuste pré-coleta, nenhum vídeo afetado.
+- 24/09/2026 — montagem: CPU → GPU h264_amf (queda de ~30 min para ~2 min por vídeo) — ajuste pré-coleta, nenhum vídeo afetado.
+- 24/09/2026 — CapCut fora do protocolo (finalização só com scripts) — ajuste pré-coleta, nenhum vídeo afetado.
+- [data] — [o que mudou] — [motivo] — vídeos afetados: [números]
+
+BASELINE LITERATURA (produção manual — substitui o MBASE não produzido; uso na Discussão, como faixa de mercado, não medição nossa; levantado em 29/11/2026):
+- Edição de YouTube típica: 45–60 min de edição por minuto pronto (VeedYou 2026; TastyEdits 2026).
+- TechSmith (2026): 1–2 h por minuto pronto. Univ. Flórida (IFAS Ext.): pelo menos 1 h por minuto.
+- Vídeo comentado de 10 min: 8–12 h só de edição (Umbrella Creators 2026).
+- Documentário profissional: ~1 mês a cada 10 min prontos (IDA) — patamar acima do nosso caso, não usar como base.
+- Tradução p/ 14 min: só edição manual ficaria em 10–14 h, sem roteiro/narração/imagens; pipeline mediu ~2h50 ativas. Vantagem conservadora ~4x. Faixas, sem precisão fingida.
